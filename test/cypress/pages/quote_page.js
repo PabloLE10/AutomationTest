@@ -31,6 +31,7 @@ export class QuotePage{
         this.selectTimeline(timeline)
         this.inputVolume(volume)
         this.inputDetails(details)
+        this.clickSubmit()
     }
 
     inputFirstName(firstName){
