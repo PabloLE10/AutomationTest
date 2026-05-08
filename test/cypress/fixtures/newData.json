@@ -1,0 +1,15 @@
+{
+    "data": [
+        {
+            "firstName": "Pablo",
+            "lastName": "Lopez",
+            "email": "test@test.com",
+            "phone": "123456789",
+            "company": "Test Company",
+            "industry": "E-Commerce & Retail",
+            "timeline": "Immediate (Within 1 month)",
+            "volume": "1000",
+            "details": "This is an automation test"
+        }
+    ]
+}
